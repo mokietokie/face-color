@@ -78,16 +78,12 @@ export default function CameraPage() {
         <section className="relative overflow-hidden rounded-lg border border-ink/10 bg-ink shadow-soft">
           <video ref={videoRef} playsInline muted className="aspect-[4/5] h-full min-h-[560px] w-full scale-x-[-1] object-cover md:aspect-video" />
           <div className="pointer-events-none absolute inset-0">
-            <div className="absolute left-1/2 top-[49%] h-[82%] w-[72%] -translate-x-1/2 -translate-y-1/2 rounded-[50%] border-2 border-white/85 shadow-[0_0_0_999px_rgba(0,0,0,0.18)] md:top-[48%] md:h-[70%] md:w-[58%]" />
-            <div className="absolute left-1/2 top-[66%] h-[24%] w-[86%] -translate-x-1/2 rounded-t-[52%] border-t-2 border-white/85 md:top-[68%] md:w-[76%]" />
-            <div className="absolute left-1/2 top-[75%] h-[18%] w-[72%] -translate-x-1/2 rounded-t-[48%] border-x-2 border-white/55 md:top-[76%] md:w-[62%]" />
+            <div className="absolute left-1/2 top-[47%] h-[72%] w-[54%] max-w-[360px] -translate-x-1/2 -translate-y-1/2 rounded-[48%_48%_44%_44%/56%_56%_44%_44%] border-2 border-white/85 shadow-[0_0_0_999px_rgba(0,0,0,0.18)] md:top-[46%] md:h-[66%] md:w-[38%] md:max-w-[420px]" />
+            <div className="absolute left-1/2 top-[66%] h-[20%] w-[76%] -translate-x-1/2 rounded-t-[48%] border-t-2 border-white/85 md:top-[67%] md:w-[62%]" />
+            <div className="absolute left-1/2 top-[75%] h-[15%] w-[62%] -translate-x-1/2 rounded-t-[44%] border-x-2 border-white/55 md:top-[75%] md:w-[50%]" />
             <div className="absolute bottom-5 left-1/2 -translate-x-1/2 rounded-full bg-ink/70 px-3 py-1.5 text-xs font-black text-white/90 backdrop-blur">
               얼굴과 어깨선을 함께 맞춰주세요
             </div>
-          </div>
-          <div className="absolute left-4 right-4 top-4 rounded-lg bg-white/80 p-3 backdrop-blur md:right-auto md:w-[440px]">
-            <b className="block">얼굴과 어깨가 가이드 안에 들어오게 맞춰주세요</b>
-            <span className="mt-1 block text-sm leading-6 text-muted">결과 카드에 원본을 넣기 위해 목선, 어깨선, 상의 윗부분까지 보이게 촬영하면 좋아요.</span>
           </div>
         </section>
 
