@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #201b20;
+  --muted: #746a70;
+  --line: #e9e1df;
+  --paper: #fffaf7;
+  --rose: #c95f7d;
+  --plum: #7c4a63;
+  --blue: #6a8fbd;
+  --mint: #8fb9a8;
+  --lemon: #f2d56b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    linear-gradient(180deg, rgba(255, 250, 247, 0.95), rgba(248, 249, 245, 0.96)),
+    repeating-linear-gradient(90deg, rgba(32, 27, 32, 0.035) 0 1px, transparent 1px 88px);
+}
+
+button {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(201, 95, 125, 0.22);
+}
